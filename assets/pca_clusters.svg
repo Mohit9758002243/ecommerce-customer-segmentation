@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340">
+  <rect width="760" height="340" rx="16" fill="#0b0f17"/>
+  <rect x="1" y="1" width="758" height="338" rx="15" fill="none" stroke="#1e293b"/>
+  <text x="32" y="42" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="700">Customer Segmentation — PCA 2D Cluster Projection (Illustrative)</text>
+  <text x="32" y="64" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">4,697 transactions · 500 customers · Optimal K = 5 · Silhouette Score = 0.4425</text>
+
+  <!-- Axes -->
+  <line x1="60" y1="175" x2="480" y2="175" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="270" y1="88" x2="270" y2="270" stroke="#1e293b" stroke-dasharray="4 4"/>
+
+  <!-- High Value Champions (Cyan) -->
+  <circle cx="405" cy="118" r="7" fill="#22d3ee"/><circle cx="425" cy="130" r="6" fill="#22d3ee"/>
+  <circle cx="392" cy="136" r="6" fill="#22d3ee"/><circle cx="436" cy="112" r="5" fill="#22d3ee"/>
+
+  <!-- Loyal (Blue) -->
+  <circle cx="330" cy="150" r="6" fill="#3b82f6"/><circle cx="350" cy="162" r="6" fill="#3b82f6"/>
+  <circle cx="318" cy="166" r="5" fill="#3b82f6"/><circle cx="342" cy="140" r="5" fill="#3b82f6"/>
+
+  <!-- New (Violet) -->
+  <circle cx="220" cy="126" r="6" fill="#8b5cf6"/><circle cx="240" cy="118" r="5" fill="#8b5cf6"/>
+  <circle cx="205" cy="140" r="5" fill="#8b5cf6"/><circle cx="232" cy="144" r="5" fill="#8b5cf6"/>
+
+  <!-- At Risk (Amber) -->
+  <circle cx="170" cy="212" r="6" fill="#f59e0b"/><circle cx="192" cy="222" r="5" fill="#f59e0b"/>
+  <circle cx="155" cy="228" r="5" fill="#f59e0b"/><circle cx="184" cy="202" r="5" fill="#f59e0b"/>
+
+  <!-- Lost (Slate) -->
+  <circle cx="105" cy="245" r="6" fill="#64748b"/><circle cx="124" cy="252" r="5" fill="#64748b"/>
+  <circle cx="95" cy="258" r="5" fill="#64748b"/><circle cx="116" cy="234" r="5" fill="#64748b"/>
+
+  <!-- Legend Box -->
+  <rect x="504" y="92" width="224" height="178" rx="12" fill="#111827" stroke="#1e293b"/>
+  <text x="522" y="118" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="12" font-weight="700">5 Verified Segments (K=5)</text>
+  <circle cx="528" cy="144" r="5" fill="#22d3ee"/><text x="542" y="148" fill="#e2e8f0" font-family="ui-sans-serif, sans-serif" font-size="12">High Value Champions</text>
+  <circle cx="528" cy="170" r="5" fill="#3b82f6"/><text x="542" y="174" fill="#e2e8f0" font-family="ui-sans-serif, sans-serif" font-size="12">Loyal</text>
+  <circle cx="528" cy="196" r="5" fill="#8b5cf6"/><text x="542" y="200" fill="#e2e8f0" font-family="ui-sans-serif, sans-serif" font-size="12">New</text>
+  <circle cx="528" cy="222" r="5" fill="#f59e0b"/><text x="542" y="226" fill="#e2e8f0" font-family="ui-sans-serif, sans-serif" font-size="12">At Risk</text>
+  <circle cx="528" cy="248" r="5" fill="#64748b"/><text x="542" y="252" fill="#e2e8f0" font-family="ui-sans-serif, sans-serif" font-size="12">Lost</text>
+
+  <text x="32" y="308" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">Silhouette Score: 0.4425  |  CV Projection: 30–40% Marketing ROI Improvement (Targeted vs Blanket)</text>
+</svg>
